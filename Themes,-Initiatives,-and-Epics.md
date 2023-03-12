@@ -6,7 +6,7 @@
 
 # Theme: DevOps and SRE
 
-## Initiative: Containerization
+## Initiative: Utilize Containers
 Acceptance Criteria:
 - All existing applications and services have been containerized using Docker
 - Docker images have been created and tested for each application
