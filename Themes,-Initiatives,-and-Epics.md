@@ -25,6 +25,13 @@ User Stories:
 
 # Theme: Testing and Quality Assurance
 
+## Initiative: Automated Site Performance Testing
+Acceptance Criteria:
+- Define key performance metrics for the website, such as page load time, time to first byte, and requests per second.
+- Build an automated performance testing framework measures are reports on key performance metrics.
+- Define a suite of performance tests that cover common user scenarios, such as browsing product pages, adding items to a shopping cart, and checking out.
+
+
 # Theme: Responsive Content Template and Homepage
 
 # Theme: Legal
