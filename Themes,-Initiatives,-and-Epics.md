@@ -23,8 +23,6 @@ Acceptance Criteria:
 User Stories:
 - As a new developer employee, I would like to run a script to provision a dev environment on my local PC so that I can become productive as quickly as possible.
 
-### Epic: 
-
 # Theme: Testing and Quality Assurance
 
 # Theme: Responsive Content Template and Homepage
