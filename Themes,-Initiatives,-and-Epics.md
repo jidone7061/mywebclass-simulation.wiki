@@ -43,3 +43,10 @@ User Stories:
 # Theme: Legal
 
 # Theme: Team Improvement
+
+## Initiative: Streamline the Deployment Process
+
+### Epic: Continuous Integration and Delivery
+
+User Stories:
+- As a developer, I want to view the latest copy of the website using GitHub pages so that I can view the progress of the sprint.
