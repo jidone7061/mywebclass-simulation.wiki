@@ -31,6 +31,12 @@ Acceptance Criteria:
 - Build an automated performance testing framework measures are reports on key performance metrics.
 - Define a suite of performance tests that cover common user scenarios, such as browsing product pages, adding items to a shopping cart, and checking out.
 
+### Epic: Develop Performance Test Framework with Playwright
+
+User Stories:
+- As a QA engineer, I want to create a performance test framework using Playwright that can be used to measure site performance in the browser
+- As a QA engineer, I want to integrate the performance test framework with our CI/CD pipeline
+- As a QA engineer, I want to capture and analyze performance data from the automated tests
 
 # Theme: Responsive Content Template and Homepage
 
