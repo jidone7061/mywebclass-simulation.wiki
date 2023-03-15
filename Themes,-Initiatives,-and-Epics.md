@@ -2,7 +2,7 @@
 
 # Theme: Web Accessibility & Internationalization
 
-## Initiative Web Accessibility
+## Initiative 1 - Web Accessibility
 
 ### Epic: Implement Web Accessibility for the Website
 
@@ -31,7 +31,7 @@ As a website owner, I want to ensure that my website is accessible to people wit
 
 * As a website owner, I want to consult with web accessibility experts and disability advocates to ensure that the website is fully accessible and meets the needs of all users.
 
-## Initiative - Internationalization
+## Initiative 2 - Internationalization
 ### Epic 1: Implement language localization
 As a user of the website, I want to be able to view the website in my preferred language, so that I can easily understand and navigate the website.
 
